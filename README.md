@@ -23,9 +23,9 @@ JavaScript and asynchronous operations.
 Handling user input and dynamic content.
 GitHub and website deployment.
 
-🌐 Live Demo
+ Live Demo
 https://atmosweatherapplica.netlify.app/
 
-👩‍💻 About
+ About
 This project marks the beginning of my journey in web development as a first-year CSE-AI&ML student.
 Built with curiosity, creativity and a passion for learning! 🚀
